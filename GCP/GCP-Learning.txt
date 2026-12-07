@@ -1,0 +1,22 @@
+GCP - Google Cloud Platform
+
+1. GCP is a cloud computing platform provided by Google.
+
+2. Cloud computing provides IT resources:
+   - Virtual Machines
+   - Storage
+   - Databases
+   - Networking
+
+3. Important GCP services:
+   - Compute Engine: Virtual Machines
+   - Cloud Storage: Object Storage
+   - IAM: Identity and Access Management
+   - VPC: Virtual Private Cloud
+   - Cloud Monitoring: Monitoring and alerts
+
+4. DevOps use cases:
+   - Host applications
+   - Store application files
+   - Create cloud infrastructure
+   - Monitor application performance
